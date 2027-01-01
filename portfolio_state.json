@@ -1,11 +1,11 @@
 {
   "running": true,
   "last_processed_candle": {
-    "BTCUSDT": 1798785000000,
-    "ETHUSDT": 1798785000000,
-    "SOLUSDT": 1798785000000,
-    "BNBUSDT": 1798785000000,
-    "XRPUSDT": 1798785000000
+    "BTCUSDT": 1798815600000,
+    "ETHUSDT": 1798815600000,
+    "SOLUSDT": 1798815600000,
+    "BNBUSDT": 1798815600000,
+    "XRPUSDT": 1798815600000
   },
   "coins": {
     "BTCUSDT": {
@@ -95,17 +95,8 @@
       ]
     },
     "ETHUSDT": {
-      "cash": 0.0,
-      "position": {
-        "amount": 0.013700298905061492,
-        "entry_price": 1603.191195,
-        "entry_value": 21.986184758220947,
-        "stop_price": 1596.835145056624,
-        "initial_stop_price": 1596.835145056624,
-        "target_price": 1613.7846115722937,
-        "peak_price": 1603.191195,
-        "entry_time": "2027-01-01T06:47:17+00:00"
-      },
+      "cash": 22.08117702855734,
+      "position": null,
       "trades": [
         {
           "time": "2026-08-20T15:46:04+00:00",
@@ -155,6 +146,17 @@
           "value_usd": 21.986184758220947,
           "fee_usd": 0.021986184758220947,
           "reason": "SMA10>30 cross + trend + RSI 63.5 + volume"
+        },
+        {
+          "time": "2027-01-01T15:25:48+00:00",
+          "type": "SELL",
+          "price": 1613.3429250000002,
+          "amount": 0.013700298905061492,
+          "value_usd": 22.08117702855734,
+          "fee_usd": 0.022103280308866206,
+          "pnl_usd": 0.09499227033639457,
+          "pnl_pct": 0.43205436223251786,
+          "reason": "ATR take profit"
         }
       ]
     },
